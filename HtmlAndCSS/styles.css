@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+body{
+    background-color: #f4f4f4;
+    line-height: 1.5;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+main{
+    background-color: #fff;
+    padding: 1.5rem;
+    margin: 1rem;
+    box-shadow: 0 0 0.45rem rgba(0, 0, 0, 0.1);
+    border-radius: 0.4rem;
+}
+section{
+    background-color: aliceblue;
+    padding: 0.45rem;
+    margin: 0.45rem;
+    border-radius: 0.3rem;
+    box-shadow: 0 0 0.3rem rgba(0, 0, 0, 0.1);
+}
+section h2{
+    border-bottom: 0.2rem solid #333;
+    padding-bottom: 0.3rem;
+}
+.skills{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1.5rem;
+}
+.exp{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 2.5rem;
+}
+.projects ol{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.5rem;
+}
+footer{
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 1.5rem;
+}
+@media (max-width: 600px){
+    main{
+        padding: 1rem;
+    }
+    section{
+        padding: 0.3rem;
+        margin: 0.3rem;
+    }
+    .skills, .exp, .projects ol{
+        grid-template-columns: 1fr;
+    }
+}
+a:focus, a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+button:focus, button:hover {
+    background-color: #ff6600;
+    color: #fff;
+    cursor: pointer;
+}
